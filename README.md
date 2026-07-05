@@ -70,31 +70,27 @@
 
 ```
 EFI/OC/Kexts/
-├── Lilu.kext                   ✅ 内核补丁框架
-├── VirtualSMC.kext             ✅ SMC 模拟
-├── WhateverGreen.kext          ✅ GPU 补丁
-├── AppleALC.kext               ✅ 声卡驱动
-├── RealtekRTL8111.kext         ✅ 有线网卡驱动
-├── USBPorts.kext               ✅ USB 定制映射
-├── SMCProcessor.kext           ✅ CPU 传感器
-├── SMCSuperIO.kext             ✅ 风扇/温度
-└── RestrictEvents.kext         ✅ 事件限制
+├── Lilu.kext           ✅
+├── VirtualSMC.kext           ✅
+├── WhateverGreen.kext           ✅
+├── AppleALC.kext           ✅
+├── RealtekRTL8111.kext           ✅
+├── USBToolBox.kext           ✅
+├── UTBMap.kext           ✅
+├── SMCProcessor.kext           ✅
+├── SMCSuperIO.kext           ✅
+├── RtWlanU.kext           ✅
+└── RtWlanU1827.kext           ✅
 ```
-
 ### SSDT 热补丁
 
 ```
 EFI/OC/ACPI/
-├── SSDT-PLUG.aml       ✅ CPU 电源管理 (XCPM)
-├── SSDT-EC.aml         ✅ EC 仿冒 (Skylake 必需)
-├── SSDT-PNLF.aml       ✅ 背光控制
-├── SSDT-USBX.aml       ✅ USB 电源属性
-├── SSDT-SBUS.aml       ✅ SMBus 支持
-├── SSDT-MCHC.aml       ✅ MCHC 仿冒
-├── SSDT-HPET.aml       ✅ HPET IRQ 修复
-└── SSDT-DMAC.aml       ✅ DMA 控制器修复
+├── SSDT-PLUG.aml       ✅
+├── SSDT-EC.aml       ✅
+├── SSDT-SBUS.aml       ✅
+└── SSDT-MCHC.aml       ✅
 ```
-
 ---
 
 ## 🚀 快速开始
